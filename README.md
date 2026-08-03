@@ -59,6 +59,8 @@
 ![RAG](https://img.shields.io/badge/RAG-FF6B35?style=for-the-badge)
 ![Vector Database](https://img.shields.io/badge/VectorDB-4A90E2?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-7B61FF?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-⚡-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-🕸️-FF4154?style=for-the-badge)
 
 
 ---
