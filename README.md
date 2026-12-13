@@ -2,25 +2,26 @@
   <img src="https://komarev.com/ghpvc/?username=saifuljnu&label=Profile%20views&color=00ADD8&style=flat" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Md. Saiful Islam</h1>
+<h1 align="center">Hi 👋, I'm Md Saiful Islam</h1>
 
-<!-- Animated typing effect -->
+<!-- Animated typing effect
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=AI/Software%20Engineer%20%7C%20Problem%20Solver%20%7C%20Distributed%20Systems%20Enthusiast&font=Fira%20Code&center=true&width=1100&height=50&size=24&duration=3000&pause=1500&color=00ADD8" />
-</p>
+</p> -->
 
-<!-- Animated wave -->
+<!-- Animated wave 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=120&section=header&text=&fontSize=60" />
-</p>
+</p>-->
 
 ## 💫 About Me
 
-👨‍💻 I'm a Software Engineer with interests in Backend Development, AI Systems, Cloud Infrastructure, DevOps, and Full-Stack Technologies. Passionate about building scalable, reliable, and intelligent software solutions. <br>
-🌍 Currently doing MS in Data Science at TU Dortmund University, Germany.<br>
-⚡ I have professional experience building high-performance backend systems using Go, PostgreSQL, MongoDB, and AWS.<br>
-☁️ Passionate about Cloud-Native architecture, Kubernetes, system design and AI-ML.<br>
-🚀 I enjoy solving real-world engineering problems and continuously improving system performance and reliability.<br>
+👨‍💻 Software Engineer focused on building intelligent AI-powered applications, scalable backend systems, and reliable software solutions.<br>
+🌍 Currently pursuing an M.Sc. in Data Science at TU Dortmund University, Germany.<br>
+⚡ 3 years of professional software engineering experience, developing production-grade backend systems, distributed services, and data-intensive applications <br>
+🤖 Interested in AI Engineering, Agentic AI, LLM applications, Retrieval-Augmented Generation (RAG), and applied machine learning.<br>
+☁️ Experienced in backend technologies, with a growing focus on cloud-native systems, infrastructure, data engineering, and system reliability.<br>
+🚀 Driven by solving complex engineering problems and turning emerging technologies into practical, scalable solutions.<br>
 
 ---
 
@@ -82,7 +83,7 @@
 
 ## 🎯 Core Engineering Interests
 
-- Distributed Systems and AI/ML
+- Distributed Systems and AI Engineering
 - Cloud-Native Applications  
 - System Design & Performance Optimization  
 
