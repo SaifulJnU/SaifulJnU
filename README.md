@@ -16,11 +16,10 @@
 
 ## 💫 About Me
 
-👨‍💻 Software Engineer focused on building intelligent AI-powered applications, scalable backend systems, and reliable software solutions.<br>
+👨‍💻 SWE focused on building intelligent AI-powered applications, scalable backend systems, and reliable software solutions.<br>
 🌍 Currently pursuing an M.Sc. in Data Science at TU Dortmund University, Germany.<br>
 ⚡ 3 years of professional software engineering experience, developing production-grade backend systems, distributed services, and data-intensive applications <br>
 🤖 Interested in AI Engineering, Agentic AI, LLM applications, Retrieval-Augmented Generation (RAG), and applied machine learning.<br>
-☁️ Experienced in backend technologies, with a growing focus on cloud-native systems, infrastructure, data engineering, and system reliability.<br>
 🚀 Driven by solving complex engineering problems and turning emerging technologies into practical, scalable solutions.<br>
 
 ---
